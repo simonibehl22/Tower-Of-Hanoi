@@ -2,7 +2,7 @@
 
 | Project Name | Description |
 | ------------ | ----------- |
-| Spotify Playlist | xxxxxxxx |
+| Spotify Playlist | Uses Arrays and queues to create playlists that different songs can be put into |
 | Tower Of Hanoi | Uses recursive algorithm to solve Tower of Hanoi puzzle, moving disks from one pole to another while only being able to place smaller disks on larger ones and moving one disk at a time |
-| Whack A Shape | xxxxxxx |
+| Whack A Shape | Uses linked lists and array bags to create a graphical game that responds to user clicks and brings up random shapes |
 | DNA Tree | Uses binary tree to create algorithm to sort through DNA sequences |
